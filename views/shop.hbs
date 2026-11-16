@@ -1,6 +1,6 @@
 
 <main>
-  <h1>Shop</h1>
+  <h1>Shop without Partials</h1>
 
   {{#each products}}
     <article>
@@ -13,4 +13,10 @@
       <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
     </article>
   {{/each}}
+
+
+<h2>Shop Using Partials</h2>
+    {{#each products}}
+        {{> _productcard}}
+    {{/each}}
 </main>

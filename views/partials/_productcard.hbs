@@ -1,0 +1,9 @@
+ <article class="product-card">
+    <a href="/product/{{id}}">
+        <img src="{{image}}" alt="{{alt}}" width="600" height="600" loading="lazy">
+        <h2>{{name}}</h2>
+    </a>
+    <p class="price">{{euro price}}</p>
+    {{!-- cart.js listens for clicks on any button with data-add-to-cart --}}
+    <button type="button" data-add-to-cart="{{id}}">Add to cart</button>
+</article>
