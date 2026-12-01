@@ -1,3 +1,20 @@
+:root {
+    --brand: #5100ff;
+    --space: 0.75rem;
+}
+
+.danger {
+    --brand: #dc3545;
+}
+
+.btn {
+    background: var(--brand);
+    padding: var(--space);
+}
+
+
+
+
 html,
 body {
     width: 90%;
@@ -5,14 +22,16 @@ body {
     padding: 0px;
 }
 
-nav ul {
-    list-style: none;
-    padding-left: 0;
-}
+nav {
+    ul {
+        list-style: none;
+        padding-left: 0;
+    }
 
-nav li {
-    display: inline;
+    li {
+        display: inline;
 
+    }
 }
 
 .active {
@@ -21,16 +40,11 @@ nav li {
     padding: 0.5em;
 }
 
-nav ul li a:hover {
+/* nav ul li a:hover {
     color: white;
     background-color: rgb(100, 0, 27);
-}
+} */
 
 p {
     color: blue;
 }
-
-
-
-
-

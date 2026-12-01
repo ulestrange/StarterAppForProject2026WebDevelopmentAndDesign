@@ -1,0 +1,2 @@
+:root{--brand: #5100ff;--space: .75rem}.danger{--brand: #dc3545}.btn{background:var(--brand);padding:var(--space)}html,body{width:90%;margin:0 auto;padding:0}nav{ul{list-style:none;padding-left:0}li{display:inline}}.active{color:#fff;background-color:green;padding:.5em}p{color:#00f}
+

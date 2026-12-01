@@ -1,0 +1,42 @@
+$main-colour: #349800;
+$text-size: 18px;
+
+h1 {
+  color: $main-colour;
+}
+
+p {
+  font-size: $text-size;
+}
+
+nav {
+  background: black;
+
+  a {
+    color: white;
+
+    &:hover {
+      color: yellow;
+    }
+  }
+}
+
+
+@mixin centre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  @include centre;
+  height: 200px;
+}
+
+@mixin rounded($size) {
+  border-radius: $size;
+}
+
+.button {
+  @include rounded(1em);
+}

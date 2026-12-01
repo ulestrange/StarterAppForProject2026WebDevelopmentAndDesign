@@ -3,6 +3,8 @@ const express = require('express');
 // load handlebars
 const exphbs = require('express-handlebars');
 
+const compression = require('compression')
+
 // instantiate express
 const app = express();
 
@@ -28,6 +30,8 @@ app.engine(
   })
 );
 
+app.use(compression());
+
 // load the product catalogue from a JSON file
 // each product has: id, name, description, price, image, alt
 const products = require('./data/products.json');
@@ -39,7 +43,12 @@ app.set('views',  'views');
 
 // where to find static files - css, images, js
 
-app.use(express.static('public'));
+//app.use(express.static('public'));
+
+app.use(express.static('public', {
+  maxAge: '1y',      // Cache-Control: public, max-age=31536000
+  immutable: true    // tells the browser not to revalidate, even on reload
+}));
 
 // home page or home route
 app.get('/', (req, res) => {
